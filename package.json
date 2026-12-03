@@ -1,0 +1,9 @@
+{
+  "name": "magpie-plugin-opencode-decisions",
+  "version": "0.1.0",
+  "description": "OpenCode Zen's free Jev decision model for Magpie's System One API",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": ["index.mjs", "assets/icon.svg"],
+  "keywords": ["magpie-plugin", "opencode", "system-one", "decisions"]
+}
